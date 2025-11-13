@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Task - Manajemen Keuangan</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Manajemen Keuangan</h1>
+      <a href="index.html" class="btn ghost">Kembali ke Dashboard</a>
+    </header>
+
+    <nav class="finance-menu">
+      <ul>
+        <li><a href="#overview">Ringkasan</a></li>
+        <li><a href="#pengeluaran">Pengeluaran</a></li>
+        <li><a href="#pemasukan">Pemasukan</a></li>
+        <li><a href="#anggaran">Anggaran</a></li>
+        <li><a href="#laporan">Laporan</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section id="overview">
+        <h2>Ringkasan Keuangan</h2>
+        <p>Saldo, grafik, catatan singkat.</p>
+      </section>
+
+      <section id="pengeluaran">
+        <h2>Pengeluaran</h2>
+        <div id="expenses-list">(list pengeluaran)</div>
+        <button id="add-expense" class="btn primary">Tambah Pengeluaran</button>
+      </section>
+
+      <section id="pemasukan">
+        <h2>Pemasukan</h2>
+        <div id="income-list">(list pemasukan)</div>
+      </section>
+
+      <!-- dst... -->
+    </main>
+
+    <script src="js/main.js" type="module"></script>
+  </div>
+</body>
+</html>
